@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [SDReader.PrjPcb]
+   Generated File[SDReaderPCB.TXT]
+   Generated File[SDReaderPCB.LDP]
+   Generated File[SDReaderPCB.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 6:37:27 PM On 11/29/2026
