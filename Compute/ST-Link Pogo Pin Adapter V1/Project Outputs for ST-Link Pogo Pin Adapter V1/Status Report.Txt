@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [ST-Link Pogo Pin Adapter V1.PrjPcb]
+   Generated File[Adapter.TXT]
+   Generated File[Adapter.LDP]
+   Generated File[Adapter.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 14:28:10 On 12/13/2026
