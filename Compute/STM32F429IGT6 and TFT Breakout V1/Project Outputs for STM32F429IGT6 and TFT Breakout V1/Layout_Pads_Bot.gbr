@@ -2,7 +2,7 @@
 G04 Layer_Color=255*
 %FSLAX43Y43*%
 %MOMM*%
-%TF.SameCoordinates,40BFD2D1-2CA2-4F82-8EAB-B34CAF863DA2*%
+%TF.SameCoordinates,BCDCD0EA-E384-41A1-A391-8704DBF31FF1*%
 %TF.FilePolarity,Positive*%
 %TF.FileFunction,Pads,Bot*%
 %TF.Part,Single*%
@@ -156,5 +156,5 @@ X4500Y4500D02*
 D03*
 X70500D02*
 D03*
-%TF.MD5,4c28cda97ba6726b13d36cd41784a3a0*%
+%TF.MD5,6ee57d4e5accd6d3284974e85437fb63*%
 M02*
