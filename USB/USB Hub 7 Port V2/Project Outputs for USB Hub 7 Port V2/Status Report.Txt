@@ -1,0 +1,32 @@
+Output: Gerber X2 Files
+Type  : GerberX2
+From  : Variant [[No Variations]] of Project [USB Hub 7 Port V2.PrjPcb]
+   Generated File[Layout_Copper_Signal_Top.gbr]
+   Generated File[Layout_Copper_Signal_1.gbr]
+   Generated File[Layout_Copper_Signal_2.gbr]
+   Generated File[Layout_Copper_Signal_Bot.gbr]
+   Generated File[Layout_Pads_Bot.gbr]
+   Generated File[Layout_Pads_Top.gbr]
+   Generated File[Layout_Legend_Top.gbr]
+   Generated File[Layout_Legend_Bot.gbr]
+   Generated File[Layout_Soldermask_Top.gbr]
+   Generated File[Layout_Soldermask_Bot.gbr]
+   Generated File[Layout_Paste_Top.gbr]
+   Generated File[Layout_Paste_Bot.gbr]
+   Generated File[Layout_Keep-out.gbr]
+   Generated File[Layout_3D_Models.gbr]
+   Generated File[Layout_Poly_Planning.gbr]
+   Generated File[Layout_Physical_Outline.gbr]
+   Generated File[Layout_Part_Border.gbr]
+   Generated File[Layout_Profile.gbr]
+   Generated File[Layout_PTH_Drill.gbr]
+   Generated File[Layout_Drawing_1.gbr]
+   Generated File[Layout_Drillmap_1.gbr]
+   Generated File[Layout.EXTREP]
+   Generated File[Layout.REP]
+
+
+Files Generated   : 23
+Documents Printed : 0
+
+Finished Output Generation At 15:18:27 On 12/23/2026
